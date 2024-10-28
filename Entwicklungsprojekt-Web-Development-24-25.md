@@ -23,5 +23,5 @@ Es bedarf zunächst einer vielseitigen Formatunterstützung jeglicher Bild-, Vid
 - Verfügbarkeit (über denselben Link)
 - gleichzeitige Benutzung
 
-Concept Map
+**Concept Map**
 
