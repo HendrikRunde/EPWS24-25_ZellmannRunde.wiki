@@ -1,4 +1,4 @@
-Use Case für Admins
+# Use Case für Admins
 
 Titel: Erstellen eines personalisierten Links mit Dateioptimierungs-Vorgaben
 
@@ -26,7 +26,7 @@ Der Kunde erhält einen personalisierten Link mit den festgelegten Vorgaben zur 
 
 
 
-Use Case für Kunden
+# Use Case für Kunden
 
 Titel: Upload und Download von optimierten Dateien
 
