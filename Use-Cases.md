@@ -35,14 +35,15 @@ Titel: Upload und Download von optimierten Dateien
 Beschreibung: Der Kunde erhält vom Admin einen personalisierten Link, über den er Dateien hochladen kann. Diese Dateien werden automatisch nach den Vorgaben des Admins optimiert und stehen anschließend zum Download bereit.
 
 Ablauf:
-1.Der Kunde erhält einen personalisierten Link vom Admin und öffnet diesen in einem Browser.
-2.Nach dem Öffnen des Links wird der Kunde zur Startseite der Anwendung geleitet, wo eine kurze Anleitung angezeigt wird, die den Upload- und Optimierungsprozess erklärt.
-3.Der Kunde sieht den Upload-Bereich mit der Option, Dateien per Drag-and-Drop hinzuzufügen oder über eine Schaltfläche gezielt von seinem Gerät auszuwählen.
-4.Der Kunde zieht Dateien in den Upload-Bereich oder klickt auf „Dateien auswählen“
-5.Die Anwendung startet den Upload-Prozess automatisch. Währenddessen zeigt eine Fortschrittsanzeige den aktuellen Status des Uploads und der Optimierung an, damit der Kunde den Fortschritt nachvollziehen kann.
-6.Sobald der Upload abgeschlossen ist, beginnt die Anwendung mit der Optimierung der Dateien. Eine visuelle Anzeige weist den Kunden darauf hin, dass der Vorgang noch läuft
-7.Nach Abschluss der Optimierung erhält der Kunde eine Abschlussmeldung.
-8.Eine Download-Schaltfläche erscheint, über die der Kunde die optimierten Dateien direkt auf sein Gerät herunterladen kann.
-9.Falls das vom Admin festgelegte Guthabenlimit erreicht ist, wird der Kunde darüber informiert und erhält ggf. eine Nachricht, wie er weitere Uploads anfragen kann.
+1.  Der Kunde erhält einen personalisierten Link vom Admin und öffnet diesen in einem Browser.
+2.  Nach dem Öffnen des Links wird der Kunde zur Startseite der Anwendung geleitet, wo eine kurze Anleitung angezeigt wird, die den Upload- und Optimierungsprozess erklärt.
+3.  Der Kunde sieht den Upload-Bereich mit der Option, Dateien per Drag-and-Drop hinzuzufügen oder über eine Schaltfläche gezielt von seinem Gerät auszuwählen.
+4.  Der Kunde zieht Dateien in den Upload-Bereich oder klickt auf „Dateien auswählen“
+5.  Die Anwendung startet den Upload-Prozess automatisch. Währenddessen zeigt eine Fortschrittsanzeige den aktuellen Status des Uploads und der Optimierung an, damit der Kunde den Fortschritt nachvollziehen kann.
+6.  Sobald der Upload abgeschlossen ist, beginnt die Anwendung mit der Optimierung der Dateien. Eine visuelle Anzeige weist den Kunden darauf hin, dass der Vorgang noch läuft
+7.  Nach Abschluss der Optimierung erhält der Kunde eine Abschlussmeldung.
+8.  Eine Download-Schaltfläche erscheint, über die der Kunde die optimierten Dateien direkt auf sein Gerät herunterladen kann.
+9.  Falls das vom Admin festgelegte Guthabenlimit erreicht ist, wird der Kunde darüber informiert und erhält ggf. eine Nachricht, wie er weitere Uploads anfragen kann.
 
-Ergebnis: Der Kunde erhält die optimierten Dateien, die er ohne weitere Anpassungen direkt in das CMS hochladen kann. Der gesamte Vorgang ist schnell und benutzerfreundlich und erfordert kein technisches Vorwissen.
+Ergebnis:
+ Der Kunde erhält die optimierten Dateien, die er ohne weitere Anpassungen direkt in das CMS hochladen kann. Der gesamte Vorgang ist schnell und benutzerfreundlich und erfordert kein technisches Vorwissen.
