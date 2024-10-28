@@ -1,4 +1,4 @@
-Einleitende Worte
+**Einleitende Worte**
 Im Rahmen des Entwicklungsprojekts mit dem Schwerpunkt Web Development wird verlangt eine Webapplikation zu entwickeln, die es ermöglicht zu große Mediendateien zu verkleinern bzw. zu komprimieren bevor diese in einem CMS hochgeladen werden.
 
 Problemstellung
