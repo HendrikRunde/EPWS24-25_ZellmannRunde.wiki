@@ -25,3 +25,4 @@ Es bedarf zunächst einer vielseitigen Formatunterstützung jeglicher Bild-, Vid
 
 **Concept Map**
 
+![Mind Map](https://github.com/user-attachments/assets/d2ba943d-73ac-4807-8d82-36818721f52c)
