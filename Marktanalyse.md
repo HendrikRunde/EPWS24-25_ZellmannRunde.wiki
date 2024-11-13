@@ -36,7 +36,7 @@ Kraken.io ist ein leistungsstarkes Tool zur Bildkomprimierung, das sowohl eine w
 - API-Zugang für nahtlose Integration in Anwendungen.
 - Gute Komprimierungsqualität und hohe Flexibilität für Bilder.
 
-**Schwächen:***
+**Schwächen:**
 - Keine Unterstützung für Video- oder Audiodateien.
 - Keine erweiterten Verwaltungsfunktionen für Benutzer ohne technische Kenntnisse.
 
@@ -88,6 +88,56 @@ Potenzial für ShrinkIT: Unser Projekt zielt darauf ab, diese Lücken zu schlie�
    - Möglichkeit, sich als Benutzer zu registrieren/annmelden
    - dennoch viel ungenutzter Raum
 
-# Vergleich mit unserer Anwendung ShrinkIT
+## Vergleich mit unserer Anwendung ShrinkIT
 
 Nach genauerer Betrachtung des Markts fällt auf, dass die bestehenden Webanwendungen nahezu allesamt veraltet bzw. in die Jahre gekommen sind. Keine dieser Anwendungen ist responsive (ungeeignet für mobile Endgeräte) Zudem bieten keinerlei Anwendungen die Option sowohl Bild-, als auch Video- und Audioformate zu verkleinern. Unsere Webanwendung fokussiert sich dabei vor allem auf die Berücksichtigung aller Dateiformate mit einer modernen und anschaulichen Umsetzung. Das Feauture der Benutzerregistrierung wird ebenfalls verwendet, um es Kunden zu ermöglichen auf deren verkleinerte Dateien über einen personalisierten Link dauerhaft zuzugreifen.
+
+
+# Dateiformate
+
+Um eine fundierte Entscheidung über die zu unterstützenden Dateiformate zu treffen, ist es wichtig, aktuelle und verlässliche Daten zur Verbreitung dieser Formate zu berücksichtigen. Die folgende Tabelle bietet einen Überblick über die am häufigsten verwendeten Formate in den Kategorien Bilder, Videos und Audio:
+
+| Kategorie |Dateiformat | Verbreitung |
+|-----------|------------|-------------|
+| Bilder    |  PNG       | sehr hoch   |
+|           |  JPEG      | sehr hoch   |
+|           |  GIF       | mittel      |
+|           |  SVG       | hoch        |
+|           |  WebP      | mittel      |
+|           |            |             |
+| Video     |  MP4       | sehr hoch   |
+|           |  AVI       | mittel      |
+|           |  MOV       | hoch        |
+|           |  MKV       | mittel      |
+|           |  WMV       | mittel      |
+|           |            |             |
+| Audio     | MP3        | sehr hoch   |
+|           | WAV        | hoch        |
+|           | AAC        | hoch        |
+|           | FLAC       | mittel      |
+|           | OGG        | gering      |
+
+
+**Hinweis:** Die angegebenen Marktanteile sind geschätzte Werte, da sie je nach Quelle und Erhebungsmethode variieren. Sie dienen als Richtwerte, um die relative Verbreitung der Formate einzuschätzen.
+
+**Schlussfolgerungen:**
+- Bilder: Die Formate JPEG, PNG, SVG und GIF sollten prioritär unterstützt werden, da sie den Großteil der im Web verwendeten Bilddateien ausmachen.
+- Videos: MP4 ist das dominierende Videoformat und sollte daher unbedingt unterstützt werden. MOV und AVI sind ebenfalls weit verbreitet und sollten berücksichtigt werden.
+- Audio: MP3 ist das am häufigsten verwendete Audioformat. WAV und AAC gewinnen an Bedeutung und sollten ebenfalls unterstützt werden.
+
+Durch die Unterstützung dieser Formate wird sichergestellt, dass die Anwendung den Großteil der gängigen Mediendateien verarbeiten kann, was die Benutzerfreundlichkeit und den Nutzen der Anwendung erhöht.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
