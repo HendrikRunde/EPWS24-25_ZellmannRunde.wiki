@@ -47,3 +47,30 @@ Ablauf:
 
 Ergebnis:
  Der Kunde erhält die optimierten Dateien, die er ohne weitere Anpassungen direkt in das CMS hochladen kann. Der gesamte Vorgang ist schnell und benutzerfreundlich und erfordert kein technisches Vorwissen.
+
+
+# User Flow Account-Manager und Kunde
+
+Account-Manager
+1. Anmeldung im Adminbereich 
+2. Definition der Vorgaben für Dateigröße/Auflösung
+3. Auswahl des Kunden
+4. Definition bzw. Prüfen des Guthabens für jeden einzelnen Kunden
+5. Definition bzw. Prüfen des Gültigkeitszeitraumes personalisierter Links
+6. Generierung des personalisierten Zugriffslinks
+7. Änderungen speichern
+
+Kunde
+1. Anmeldung in der Anwendung
+2. Dashboard-Übersicht
+
+3a. erhält Information, ob noch genügend Guthaben vorhanden ist
+
+3b. Exception: weitere Verkleinerung nicht möglich
+
+4a. Hochladen der gewünschten Mediendatei
+
+4b. Möglichkeit Vorgang abzubrechen
+
+5. Visuelle Bestätigung und Erhalten des fertigen Ergebnisses als Download
+
