@@ -1,1 +1,3 @@
-Welcome to the EPWS24-25_ZellmannRunde wiki!
+# Willkommen zum ShrinkIT Wiki
+
+Willkommen im Wiki unseres Projekts ShrinkIT! ShrinkIT ist eine Webanwendung in Entwicklung, die das Ziel hat, große Mediendateien – wie Bilder, Videos und Audiodateien – zu komprimieren und zu optimieren, bevor sie in Content-Management-Systeme (CMS) hochgeladen werden. Unser Projekt verfolgt die Vision, die Dateigrößen zu reduzieren, ohne die Qualität zu beeinträchtigen, um so die Ladezeiten und Performance von Webseiten zu verbessern. In diesem Wiki finden Sie alle wichtigen Informationen zu unserem aktuellen Entwicklungsstand, den geplanten Funktionen und technischen Herausforderungen.
