@@ -40,7 +40,7 @@ Kraken.io ist ein leistungsstarkes Tool zur Bildkomprimierung, das sowohl eine w
 - Keine Unterstützung für Video- oder Audiodateien.
 - Keine erweiterten Verwaltungsfunktionen für Benutzer ohne technische Kenntnisse.
 
-###Cloudinary:
+### Cloudinary:
 
 Cloudinary ist ein umfassender Mediendienst, der sich auf die Verwaltung und Optimierung multimedialer Inhalte spezialisiert hat. Die Plattform unterstützt nicht nur Bilder, sondern auch Videos und bietet Funktionen wie Transformationen, automatische Anpassungen für verschiedene Endgeräte, SEO-Optimierung und umfangreiche API-Funktionalitäten. Diese Flexibilität macht Cloudinary besonders attraktiv für Unternehmen mit größeren Medienbibliotheken und komplexen Anforderungen. Cloudinary richtet sich vorwiegend an Entwickler und Unternehmen, da die Plattform umfangreiche Konfigurationsmöglichkeiten bietet, die für technisch unerfahrene Benutzer eine Herausforderung sein können.
 
@@ -60,13 +60,13 @@ Cloudinary ist ein umfassender Mediendienst, der sich auf die Verwaltung und Opt
 
 
 
-##Lücken und Potenzial
+## Lücken und Potenzial
 
 Der Markt für Medienoptimierung ist derzeit stark segmentiert, mit spezialisierten Lösungen, die sich entweder auf spezifische Dateitypen (hauptsächlich Bilder) oder auf Nutzer mit technischen Kenntnissen konzentrieren. TinyPNG und Kraken.io sind benutzerfreundlich und leicht zugänglich, aber sie unterstützen nur Bilder und bieten keine erweiterten Verwaltungs- oder Anpassungsfunktionen. Cloudinary wiederum deckt eine breite Palette an Funktionen und Medienformaten ab, ist jedoch komplex und oft überdimensioniert für kleinere Unternehmen und CMS-Benutzer mit eingeschränkten technischen Fähigkeiten.
 
 Potenzial für ShrinkIT: Unser Projekt zielt darauf ab, diese Lücken zu schließen, indem es eine benutzerfreundliche Plattform bietet, die sowohl Bilder als auch Videos und Audiodateien unterstützt und sich durch intuitive Bedienung und CMS-kompatible Funktionen auszeichnet. Da Unternehmen und Content-Ersteller zunehmend auf multimediale Inhalte setzen, wächst der Bedarf an einfachen, flexiblen Tools zur Medienoptimierung, die ohne technisches Know-how auskommen. Ein Trend zu benutzerfreundlichen, skalierbaren Anwendungen zeigt, dass es Potenzial für ein Tool gibt, das speziell auf CMS-Anforderungen zugeschnitten ist und die Bedürfnisse sowohl von Content-Manager als auch Endanwendern erfüllt. ShrinkIT könnte hier eine führende Rolle übernehmen, indem es eine umfassende und dennoch zugängliche Lösung für den Umgang mit großen Mediendateien bietet.
 
-# Marktanalyse
+## weitere Wettbewerber:
 
 1. Compress JPEG/PNG/GIF/PDF compressing.com
    - bis zu 20 Bilddateien können zur selben Zeit komprimiert werden
