@@ -1,3 +1,6 @@
+
+![Screenshot 2024-11-17 233021](https://github.com/user-attachments/assets/16005b26-f80e-4cdc-a2a2-693d103baa68)
+
 Persona 1: Anna Müller
 
 Alter: 32 Jahre
