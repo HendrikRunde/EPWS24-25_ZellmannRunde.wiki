@@ -3,6 +3,8 @@
 # 11.11 1. Audit
 * Marktanalyse ausgearbeitet
 * POCs angepasst
+* Weekly Documentation
+* Personas erstellt
 * Use Case Diagramme in Arbeit
 
 # 4.11 4. Open Space
