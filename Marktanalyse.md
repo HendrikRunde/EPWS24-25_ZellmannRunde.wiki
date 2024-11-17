@@ -68,18 +68,25 @@ Potenzial für ShrinkIT: Unser Projekt zielt darauf ab, diese Lücken zu schlie�
 
 ## weitere Wettbewerber:
 
+![Screenshot 2024-11-17 230132](https://github.com/user-attachments/assets/f6fdbd94-c1ad-4d6d-9d1e-e356dbab27ab)
+
 1. Compress JPEG/PNG/GIF/PDF compressing.com
    - bis zu 20 Bilddateien können zur selben Zeit komprimiert werden
    - ausschließlich auf Bilddateien beschränkt
    - kaum Struktur
    - unübersichtlich
    - Fokus auf Schlichtheit, User Experience (UX) leidet dennoch darunter
-   
+
+![image](https://github.com/user-attachments/assets/389f5b49-8bbb-4c33-b101-f076bf12afbf)
+  
 2. Online-umwandeln.de
    - Videodateien in nur 3 Schritten umwandeln
    - ausschließlich auf Videodateien beschränkt
    - sichtlich veraltetes Layout/Design
    - mangelhafte User Experience
+
+![Screenshot 2024-11-17 230414](https://github.com/user-attachments/assets/8a1dde73-a44f-4b2f-9c45-4938c23f7f19)
+![Screenshot 2024-11-17 230442](https://github.com/user-attachments/assets/8c9f4abb-de4a-486e-aac6-5509b60f16b0)
 
 3. Clideo
    - Videokomprimierung
@@ -90,7 +97,7 @@ Potenzial für ShrinkIT: Unser Projekt zielt darauf ab, diese Lücken zu schlie�
 
 ## Vergleich mit unserer Anwendung ShrinkIT
 
-Nach genauerer Betrachtung des Markts fällt auf, dass die bestehenden Webanwendungen nahezu allesamt veraltet bzw. in die Jahre gekommen sind. Keine dieser Anwendungen ist responsive (ungeeignet für mobile Endgeräte) Zudem bieten keinerlei Anwendungen die Option sowohl Bild-, als auch Video- und Audioformate zu verkleinern. Unsere Webanwendung fokussiert sich dabei vor allem auf die Berücksichtigung aller Dateiformate mit einer modernen und anschaulichen Umsetzung. Das Feauture der Benutzerregistrierung wird ebenfalls verwendet, um es Kunden zu ermöglichen auf deren verkleinerte Dateien über einen personalisierten Link dauerhaft zuzugreifen.
+Nach genauerer Betrachtung des Markts fällt auf, dass die bestehenden Webanwendungen nahezu allesamt veraltet bzw. in die Jahre gekommen sind. Keine dieser Anwendungen ist responsive (ungeeignet für mobile Endgeräte). Zudem bieten keinerlei Anwendungen die Option sowohl Bild-, als auch Video- und Audioformate zu verkleinern. Unsere Webanwendung fokussiert sich dabei vor allem auf die Berücksichtigung aller Dateiformate mit einer modernen und anschaulichen Umsetzung. Das Feauture der Benutzerregistrierung wird ebenfalls verwendet, um es Kunden zu ermöglichen auf deren verkleinerte Dateien über einen personalisierten Link dauerhaft zuzugreifen.
 
 
 # Dateiformate
