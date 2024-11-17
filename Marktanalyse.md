@@ -87,8 +87,11 @@ Potenzial für ShrinkIT: Unser Projekt zielt darauf ab, diese Lücken zu schlie�
    - mangelhafte User Experience
 
 
+
 ![Screenshot 2024-11-17 230414](https://github.com/user-attachments/assets/8a1dde73-a44f-4b2f-9c45-4938c23f7f19)
 ![Screenshot 2024-11-17 230442](https://github.com/user-attachments/assets/8c9f4abb-de4a-486e-aac6-5509b60f16b0)
+
+
 
 3. Clideo
    - Videokomprimierung
