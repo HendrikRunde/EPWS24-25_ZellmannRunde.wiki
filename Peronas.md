@@ -1,7 +1,7 @@
-
+**Persona 1**
 ![Screenshot 2024-11-17 233021](https://github.com/user-attachments/assets/16005b26-f80e-4cdc-a2a2-693d103baa68)
 
-Persona 1: Anna Müller
+Name: Anna Müller
 
 Alter: 32 Jahre
 
@@ -15,9 +15,10 @@ Bisheriger Werdegang: Abitur, Bachelor in Grafikdesign an der Mediadesign Hochsc
 
 Einkommen: 36.000€
 
+**Persona 2**
 ![Screenshot 2024-11-17 233211](https://github.com/user-attachments/assets/2885967f-ba84-4b15-9828-271237e6eb3a)
 
-Persona 2: Maximilian Schmidt
+Name: Maximilian Schmidt
 
 Alter: 28 Jahre
 
@@ -31,9 +32,10 @@ Bisheriger Werdegang: Abitur, sich danach selbstständig gemacht, Aufbau seiner 
 
 Einkommen: 75.000€
 
+**Persona 3**
 ![Screenshot 2024-11-17 233540](https://github.com/user-attachments/assets/dd1fc112-5eb1-4e95-80f5-31427b9ee885)
 
-Persona 3: Sebastian Weber
+Name: Sebastian Weber
 
 Alter: 40 Jahre
 
