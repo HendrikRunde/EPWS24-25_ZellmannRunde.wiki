@@ -1,6 +1,7 @@
 # 18.11 5. Open Space
 
 # 11.11 1. Audit
+* Video aufgenommen
 * Marktanalyse ausgearbeitet
 * POCs angepasst
 * Weekly Documentation
