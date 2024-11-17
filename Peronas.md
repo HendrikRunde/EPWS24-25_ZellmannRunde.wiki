@@ -4,7 +4,7 @@
 
 Name: Anna Müller
 
-Alter: 32 Jahre
+Alter: 28 Jahre
 
 Geschlecht: weiblich
 
@@ -12,7 +12,7 @@ Beruf: Grafikdesignerin
 
 Arbeitsstunden pro Woche: 36-40h
 
-Bisheriger Werdegang: Abitur, Bachelor in Grafikdesign an der Mediadesign Hochschule in Düsseldorf absolviert, seit 7 Jahren als Grafikdesignerin bei La Concept in Köln tätig
+Bisheriger Werdegang: Abitur, Bachelor in Grafikdesign an der Mediadesign Hochschule in Düsseldorf absolviert, seit 4 Jahren als Grafikdesignerin bei La Concept in Köln tätig
 
 Einkommen: 36.000€
 
@@ -22,7 +22,7 @@ Einkommen: 36.000€
 
 Name: Maximilian Schmidt
 
-Alter: 28 Jahre
+Alter: 26 Jahre
 
 Geschlecht: männlich
 
