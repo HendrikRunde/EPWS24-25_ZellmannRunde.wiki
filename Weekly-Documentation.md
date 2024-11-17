@@ -8,8 +8,11 @@
 # 4.11 4. Open Space
 
 # 28.10 3. Open Space
+* Fertigstellung des Exposes
+* erste Marktrecherche
 
 # 21.10 2. Open Space
+* Besprechung der Exposeinhalte
 
 # 14.10 1. Open Space
 * eigene Ideenvorschläge fürs Projekt berücksichtigt
