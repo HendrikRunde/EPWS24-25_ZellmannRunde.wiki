@@ -8,10 +8,13 @@
 * Use Case Diagramme in Arbeit
 
 # 4.11 4. Open Space
+* Use Cases formuliert
+* Concept Map ausgearbeitet
 
 # 28.10 3. Open Space
 * Fertigstellung des Exposes
 * erste Marktrecherche
+* Concept Map begonnen
 
 # 21.10 2. Open Space
 * Besprechung der Exposeinhalte
