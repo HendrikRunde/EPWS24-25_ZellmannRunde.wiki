@@ -12,3 +12,5 @@
 # 21.10 2. Open Space
 
 # 14.10 1. Open Space
+* eigene Ideenvorschläge fürs Projekt berücksichtigt
+* sich auf das vorgegebene Projektthema geeinigt
