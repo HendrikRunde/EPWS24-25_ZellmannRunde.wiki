@@ -1,4 +1,5 @@
 **Persona 1**
+
 ![Screenshot 2024-11-17 233021](https://github.com/user-attachments/assets/16005b26-f80e-4cdc-a2a2-693d103baa68)
 
 Name: Anna Müller
@@ -16,6 +17,7 @@ Bisheriger Werdegang: Abitur, Bachelor in Grafikdesign an der Mediadesign Hochsc
 Einkommen: 36.000€
 
 **Persona 2**
+
 ![Screenshot 2024-11-17 233211](https://github.com/user-attachments/assets/2885967f-ba84-4b15-9828-271237e6eb3a)
 
 Name: Maximilian Schmidt
@@ -33,6 +35,7 @@ Bisheriger Werdegang: Abitur, sich danach selbstständig gemacht, Aufbau seiner 
 Einkommen: 75.000€
 
 **Persona 3**
+
 ![Screenshot 2024-11-17 233540](https://github.com/user-attachments/assets/dd1fc112-5eb1-4e95-80f5-31427b9ee885)
 
 Name: Sebastian Weber
