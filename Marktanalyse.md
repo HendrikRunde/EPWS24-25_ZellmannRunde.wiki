@@ -7,7 +7,7 @@ Es gibt derzeit verschiedene Tools zur Medienoptimierung, die vorwiegend als Onl
 
 ### TinyPNG:
 
-TinyPNG ist ein beliebtes Online-Tool zur Bildkomprimierung, das für die Formate PNG und JPEG entwickelt wurde. Es verwendet eine verlustbehaftete Komprimierung, die die Dateigröße erheblich reduziert und dabei eine visuell ansprechende Bildqualität beibehält. TinyPNG ist einfach zu bedienen und erfordert keine Anmeldung für die Basisfunktionen. Die Plattform eignet sich gut für Einzelanwender und kleine Unternehmen, die schnell und unkompliziert Bilder für die Webnutzung optimieren möchten. Des Weiteren lässt sich TinyPNG über ein Plugin, in das CMS WorldPress integrieren. TinyPNG bietet jedoch keine Unterstützung für andere Dateiformate wie Videos oder Audio und stellt auch keine erweiterten Verwaltungsmöglichkeiten zur Verfügung.
+TinyPNG ist ein beliebtes Online-Tool zur Bildkomprimierung, das für die Formate PNG und JPEG entwickelt wurde. Es verwendet eine verlustbehaftete Komprimierung, die die Dateigröße erheblich reduziert und dabei eine visuell ansprechende Bildqualität beibehält. TinyPNG ist einfach zu bedienen und erfordert keine Anmeldung für die Basisfunktionen. Die Plattform eignet sich gut für Einzelanwender und kleine Unternehmen, die schnell und unkompliziert Bilder für die Webnutzung optimieren möchten. TinyPNG bietet jedoch keine Unterstützung für andere Dateiformate wie Videos oder Audio und stellt keine Funktionen zur Verfügung, mit denen Nutzer den Upload- und Optimierungsprozess gezielt verwalten, anpassen oder nachverfolgen können.
 
 <img width="1440" alt="TinyPNG Webseite Bild" src="https://github.com/user-attachments/assets/b0e3e692-7af3-49ed-9b01-87030734edff">
 
@@ -60,44 +60,51 @@ Cloudinary ist ein umfassender Mediendienst, der sich auf die Verwaltung und Opt
 
 
 
-## Lücken und Potenzial
+### Compress JPEG/PNG/GIF/PDF compressing.com:
 
-Der Markt für Medienoptimierung ist derzeit stark segmentiert, mit spezialisierten Lösungen, die sich entweder auf spezifische Dateitypen (hauptsächlich Bilder) oder auf Nutzer mit technischen Kenntnissen konzentrieren. TinyPNG und Kraken.io sind benutzerfreundlich und leicht zugänglich, aber sie unterstützen nur Bilder und bieten keine erweiterten Verwaltungs- oder Anpassungsfunktionen. Cloudinary wiederum deckt eine breite Palette an Funktionen und Medienformaten ab, ist jedoch komplex und oft überdimensioniert für kleinere Unternehmen und CMS-Benutzer mit eingeschränkten technischen Fähigkeiten.
-
-Potenzial für ShrinkIT: Unser Projekt zielt darauf ab, diese Lücken zu schließen, indem es eine benutzerfreundliche Plattform bietet, die sowohl Bilder als auch Videos und Audiodateien unterstützt und sich durch intuitive Bedienung und CMS-kompatible Funktionen auszeichnet. Da Unternehmen und Content-Ersteller zunehmend auf multimediale Inhalte setzen, wächst der Bedarf an einfachen, flexiblen Tools zur Medienoptimierung, die ohne technisches Know-how auskommen. Ein Trend zu benutzerfreundlichen, skalierbaren Anwendungen zeigt, dass es Potenzial für ein Tool gibt, das speziell auf CMS-Anforderungen zugeschnitten ist und die Bedürfnisse sowohl von Content-Manager als auch Endanwendern erfüllt. ShrinkIT könnte hier eine führende Rolle übernehmen, indem es eine umfassende und dennoch zugängliche Lösung für den Umgang mit großen Mediendateien bietet.
-
-## weitere Wettbewerber:
-
-![Screenshot 2024-11-17 230132](https://github.com/user-attachments/assets/f6fdbd94-c1ad-4d6d-9d1e-e356dbab27ab)
-
-1. Compress JPEG/PNG/GIF/PDF compressing.com
    - bis zu 20 Bilddateien können zur selben Zeit komprimiert werden
    - ausschließlich auf Bilddateien beschränkt
    - kaum Struktur
    - unübersichtlich
    - Fokus auf Schlichtheit, User Experience (UX) leidet dennoch darunter
 
-![image](https://github.com/user-attachments/assets/389f5b49-8bbb-4c33-b101-f076bf12afbf)
-  
-2. Online-umwandeln.de
+![Screenshot 2024-11-17 230132](https://github.com/user-attachments/assets/f6fdbd94-c1ad-4d6d-9d1e-e356dbab27ab)
+
+
+### Online-umwandeln.de:
+
    - Videodateien in nur 3 Schritten umwandeln
    - ausschließlich auf Videodateien beschränkt
    - sichtlich veraltetes Layout/Design
    - mangelhafte User Experience
 
-![Screenshot 2024-11-17 230414](https://github.com/user-attachments/assets/8a1dde73-a44f-4b2f-9c45-4938c23f7f19)
-![Screenshot 2024-11-17 230442](https://github.com/user-attachments/assets/8c9f4abb-de4a-486e-aac6-5509b60f16b0)
+![image](https://github.com/user-attachments/assets/389f5b49-8bbb-4c33-b101-f076bf12afbf)
 
-3. Clideo
+
+### Clideo:
+
    - Videokomprimierung
    - wesentlich anschaulicher als bisherige Beispiele
    - Erwähnung der Features (unterstützte Dateiformate, Verschlüsselung, Ergebnisvorschau)
    - Möglichkeit, sich als Benutzer zu registrieren/annmelden
    - dennoch viel ungenutzter Raum
 
-## Vergleich mit unserer Anwendung ShrinkIT
+![Screenshot 2024-11-17 230414](https://github.com/user-attachments/assets/8a1dde73-a44f-4b2f-9c45-4938c23f7f19)
+![Screenshot 2024-11-17 230442](https://github.com/user-attachments/assets/8c9f4abb-de4a-486e-aac6-5509b60f16b0)
 
-Nach genauerer Betrachtung des Markts fällt auf, dass die bestehenden Webanwendungen nahezu allesamt veraltet bzw. in die Jahre gekommen sind. Keine dieser Anwendungen ist responsive (ungeeignet für mobile Endgeräte). Zudem bieten keinerlei Anwendungen die Option sowohl Bild-, als auch Video- und Audioformate zu verkleinern. Unsere Webanwendung fokussiert sich dabei vor allem auf die Berücksichtigung aller Dateiformate mit einer modernen und anschaulichen Umsetzung. Das Feauture der Benutzerregistrierung wird ebenfalls verwendet, um es Kunden zu ermöglichen auf deren verkleinerte Dateien über einen personalisierten Link dauerhaft zuzugreifen.
+  
+
+## Lücken und Potenzial
+
+Der Markt für Medienoptimierung ist derzeit stark segmentiert, mit spezialisierten Lösungen, die sich entweder auf spezifische Dateitypen (hauptsächlich Bilder) oder auf Nutzer mit technischen Kenntnissen konzentrieren. TinyPNG und Kraken.io sind benutzerfreundlich und leicht zugänglich, aber sie unterstützen nur Bilder und bieten keine erweiterten Verwaltungs- oder Anpassungsfunktionen. Cloudinary wiederum deckt eine breite Palette an Funktionen und Medienformaten ab, ist jedoch komplex und oft überdimensioniert für kleinere Unternehmen und CMS-Benutzer mit eingeschränkten technischen Fähigkeiten.
+
+Nach genauerer Betrachtung des Markts fällt zudem auf, dass die bestehenden Webanwendungen nahezu allesamt veraltet bzw. in die Jahre gekommen sind. Keine dieser Anwendungen ist responsive und daher ungeeignet für mobile Endgeräte. Zudem bieten sie keine Möglichkeit, Bild-, Video- und Audioformate gleichermaßen zu komprimieren.
+
+### Potenzial für ShrinkIT:
+
+Unser Projekt zielt darauf ab, diese Lücken zu schließen, indem es eine Plattform bietet, die sowohl Bilder als auch Videos und Audiodateien unterstützt und sich durch intuitive Bedienung sowie CMS-kompatible Funktionen auszeichnet. ShrinkIT legt dabei besonderen Wert auf eine moderne und anschauliche Umsetzung, die auch für mobile Endgeräte optimiert ist. (Das Feature der Benutzerregistrierung ermöglicht es Kunden, auf ihre verkleinerten Dateien über einen personalisierten Link dauerhaft zuzugreifen.)
+
+Da Unternehmen und Content-Ersteller zunehmend auf multimediale Inhalte setzen, wächst der Bedarf an einfachen, flexiblen Tools zur Medienoptimierung, die ohne technisches Know-how auskommen. Ein Trend zu benutzerfreundlichen, skalierbaren Anwendungen
 
 
 # Dateiformate
