@@ -58,47 +58,11 @@ Cloudinary ist ein umfassender Mediendienst, der sich auf die Verwaltung und Opt
 - Kostenstruktur könnte für kleinere Unternehmen weniger attraktiv sein.
 - Möglicherweise überdimensioniert für einfache Medienoptimierung.
 
-
-
-### Compress JPEG/PNG/GIF/PDF compressing.com:
-
-   - bis zu 20 Bilddateien können zur selben Zeit komprimiert werden
-   - ausschließlich auf Bilddateien beschränkt
-   - kaum Struktur
-   - unübersichtlich
-   - Fokus auf Schlichtheit, User Experience (UX) leidet dennoch darunter
-
-![Screenshot 2024-11-17 230132](https://github.com/user-attachments/assets/f6fdbd94-c1ad-4d6d-9d1e-e356dbab27ab)
-
-
-### Online-umwandeln.de:
-
-   - Videodateien in nur 3 Schritten umwandeln
-   - ausschließlich auf Videodateien beschränkt
-   - sichtlich veraltetes Layout/Design
-   - mangelhafte User Experience
-
-![image](https://github.com/user-attachments/assets/389f5b49-8bbb-4c33-b101-f076bf12afbf)
-
-
-### Clideo:
-
-   - Videokomprimierung
-   - wesentlich anschaulicher als bisherige Beispiele
-   - Erwähnung der Features (unterstützte Dateiformate, Verschlüsselung, Ergebnisvorschau)
-   - Möglichkeit, sich als Benutzer zu registrieren/annmelden
-   - dennoch viel ungenutzter Raum
-
-![Screenshot 2024-11-17 230414](https://github.com/user-attachments/assets/8a1dde73-a44f-4b2f-9c45-4938c23f7f19)
-![Screenshot 2024-11-17 230442](https://github.com/user-attachments/assets/8c9f4abb-de4a-486e-aac6-5509b60f16b0)
-
-  
-
 ## Lücken und Potenzial
+
 
 Der Markt für Medienoptimierung ist derzeit stark segmentiert, mit spezialisierten Lösungen, die sich entweder auf spezifische Dateitypen (hauptsächlich Bilder) oder auf Nutzer mit technischen Kenntnissen konzentrieren. TinyPNG und Kraken.io sind benutzerfreundlich und leicht zugänglich, aber sie unterstützen nur Bilder und bieten keine erweiterten Verwaltungs- oder Anpassungsfunktionen. Cloudinary wiederum deckt eine breite Palette an Funktionen und Medienformaten ab, ist jedoch komplex und oft überdimensioniert für kleinere Unternehmen und CMS-Benutzer mit eingeschränkten technischen Fähigkeiten.
 
-Nach genauerer Betrachtung des Markts fällt zudem auf, dass die bestehenden Webanwendungen nahezu allesamt veraltet bzw. in die Jahre gekommen sind. Keine dieser Anwendungen ist responsive und daher ungeeignet für mobile Endgeräte. Zudem bieten sie keine Möglichkeit, Bild-, Video- und Audioformate gleichermaßen zu komprimieren.
 
 ### Potenzial für ShrinkIT:
 
