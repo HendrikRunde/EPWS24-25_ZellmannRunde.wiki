@@ -1,4 +1,9 @@
+# 25.11 6. Open Space
+
 # 18.11 5. Open Space
+* Personas überarbeitet
+* Use Cases modelliert
+* POC´s nach bestimmten Kriterien ausgearbeitet 
 
 # 11.11 1. Audit
 * Video aufgenommen
