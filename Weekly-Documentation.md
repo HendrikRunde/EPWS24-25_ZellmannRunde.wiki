@@ -1,4 +1,5 @@
 # 25.11 6. Open Space
+* erste Projektrisiken in Arbeit (folgt)
 
 # 18.11 5. Open Space
 * Personas überarbeitet
