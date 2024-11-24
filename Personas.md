@@ -116,3 +116,19 @@ Arbeitsstunden pro Woche: 40h
 Bisheriger Werdegang: Abitur, Bachelor in Wirtschaftsinformatik an der TH Köln (Campus Deutz), seit 12 Jahren als Systemadministrator bei NetCologne tätig
 
 Einkommen: 59.000€
+
+**Berufliche Tätigkeiten und Verantwortlichkeiten:**
+* Systemwartung: Überwachung und Wartung der IT-Infrastruktur des Unternehmens, einschließlich Server, Netzwerke und Datenbanken.
+* Support und Schulung: Unterstützung von Benutzern bei technischen Problemen und Durchführung von Schulungen zur Nutzung von IT-Systemen.
+* Datensicherung: Durchführung regelmäßiger Backups und Sicherstellung der Datenwiederherstellung im Falle eines Systemausfalls.
+
+**Herausforderungen:**
+* Systemausfälle: Minimierung von Ausfallzeiten und schnelle Wiederherstellung im Falle von Systemproblemen.
+* Benutzerunterstützung: Umgang mit einer Vielzahl von Benutzeranfragen und technischen Problemen, oft unter Zeitdruck.
+* Komplexität der IT-Systeme: Verwaltung einer komplexen und ständig wachsenden IT-Infrastruktur.
+
+**Bedürfnisse und Ziele:**
+* Stabilität und Sicherheit: Sicherstellung der Stabilität und Sicherheit der IT-Infrastruktur, um einen reibungslosen Betrieb des Unternehmens zu gewährleisten.
+* Benutzerzufriedenheit: Hohe Zufriedenheit der Benutzer durch schnellen und effektiven technischen Support.
+* Innovation: Implementierung neuer Technologien und Lösungen, um die Effizienz und Sicherheit der IT-Systeme zu verbessern.
+
