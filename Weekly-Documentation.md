@@ -1,5 +1,8 @@
 # 25.11 6. Open Space
-* erste Projektrisiken in Arbeit (folgt)
+* Marktanalyse -> zusammengefasst, korrigiert
+* User Flow Kunde+ Content Manager Visualisierung ergänzt
+* Personas geschärft
+* POCs ausformuliert
 
 # 18.11 5. Open Space
 * Personas überarbeitet
