@@ -115,7 +115,7 @@ Arbeitsstunden pro Woche: 40h
 
 Bisheriger Werdegang: Abitur, Bachelor in Wirtschaftsinformatik an der TH Köln (Campus Deutz), seit 12 Jahren als Content Manager bei NetCologne tätig
 
-Einkommen: 59.000€
+Einkommen: 55.000€
 
 **Berufliche Tätigkeiten und Verantwortlichkeiten:**
 * Systemwartung: Überwachung und Wartung der IT-Infrastruktur des Unternehmens, einschließlich Server, Netzwerke und Datenbanken.
