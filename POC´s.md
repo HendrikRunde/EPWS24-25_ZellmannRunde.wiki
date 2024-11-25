@@ -16,7 +16,7 @@ Exit-Kriterien:
 * Qualitätsanpassung führt zu einer signifikanten Reduktion der Dateigröße bei minimalen Qualitätseinbußen.
 * Benutzer sind in der Lage, die Qualitätsanpassung nach ihren Anforderungen anzupassen.
 
-Fall-Kriterien:
+Fail-Kriterien:
 * Die Frameworks bieten keine Option zur Qualitätsanpassung.
 * Die Qualitätsanpassung führt zu erheblichen Qualitätseinbußen oder sogar zu Datenverlust.
 * Die Option zur Qualitätsanpassung ist schwer zu konfigurieren.
@@ -32,7 +32,7 @@ Exit-Kriterien:
 * Alle Dateien werden korrekt und vollständig hochgeladen.
 * Die Upload-Dauer ist akzeptabel und wird durch die gleichzeitigen Uploads nicht übermäßig verlängert.
 
-Fall-Kriterien:
+Fail-Kriterien:
 * Das System stürzt ab oder wird extrem langsam bei mehreren gleichzeitigen Datei-Uploads.
 * Dateien werden fehlerhaft oder unvollständig hochgeladen.
 * Upload-Prozesse blockieren sich gegenseitig, wodurch die Gesamtperformance leidet.
@@ -48,7 +48,7 @@ Exit-Kriterien:
 * Die Komprimierungszeit ist akzeptabel und beeinträchtigt nicht die Benutzererfahrung (UX).
 * Benutzer sind mit der Qualität der komprimierten Dateien zufrieden.
 
-Fall-Kriterien:
+Fail-Kriterien:
 * Komprimierungsalgorithmen führen zu inakzeptablen Qualitätsverlusten bei bestimmten Dateiformaten.
 * Bestimmte Dateiformate werden nicht unterstützt oder führen zu Fehlern während der Komprimierung.
 * Die Komprimierungsdauer ist zu lang und beeinträchtigt die Benutzererfahrung.
@@ -64,7 +64,7 @@ Exit-Kriterien:
 * Fortschrittsanzeigen sind genau und reflektieren den aktuellen Status des Prozesses.
 * Benutzer sind mit den bereitgestellten Informationen zufrieden und fühlen sich gut informiert.
 
-Fall-Kriterien:
+Fail-Kriterien:
 * Nutzer erhalten keine oder unzureichende Rückmeldungen während des Upload- und Verarbeitungsprozesses.
 * Fortschrittsanzeigen sind ungenau oder bleiben hängen.
 
