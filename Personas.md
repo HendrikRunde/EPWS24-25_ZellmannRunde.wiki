@@ -109,11 +109,11 @@ Name: Sebastian Weber
 
 Alter: 40 Jahre
 
-Beruf: Systemadministrator
+Beruf: Content Manager
 
 Arbeitsstunden pro Woche: 40h
 
-Bisheriger Werdegang: Abitur, Bachelor in Wirtschaftsinformatik an der TH Köln (Campus Deutz), seit 12 Jahren als Systemadministrator bei NetCologne tätig
+Bisheriger Werdegang: Abitur, Bachelor in Wirtschaftsinformatik an der TH Köln (Campus Deutz), seit 12 Jahren als Content Manager bei NetCologne tätig
 
 Einkommen: 59.000€
 
