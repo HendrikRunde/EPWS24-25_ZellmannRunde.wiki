@@ -1,6 +1,7 @@
 # User Flow Kunde
 
-![User Flow Kunde](https://github.com/user-attachments/assets/f344ce52-5499-4ef7-b646-a4ee1bf977c2)
+![User Flow Kunde neu](https://github.com/user-attachments/assets/86c12a7f-7925-4783-9b18-b2568c56ff65)
+
 
 
 # User Flow Content Manager
@@ -11,6 +12,11 @@
 
 
 # Frühere Versionen
+
+
+### User Flow Kunde
+
+![User Flow Kunde](https://github.com/user-attachments/assets/f344ce52-5499-4ef7-b646-a4ee1bf977c2)
 
 Titel: Erstellen eines personalisierten Links mit Dateioptimierungs-Vorgaben
 
