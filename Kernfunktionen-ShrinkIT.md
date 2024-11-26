@@ -73,7 +73,7 @@
 
 
 
-8. Admin-Dashboard
+7. Admin-Dashboard
 
 - Übersichtlich gestaltete Oberfläche zur effizienten Verwaltung aller Funktionen.
 - Intuitive Navigation und Workflows, um den administrativen Aufwand zu reduzieren.
