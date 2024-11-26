@@ -35,7 +35,7 @@
 
 - Möglichkeit, weitere Dateien hochzuladen und zu optimieren (abhängig von Guthaben und Gültigkeitszeitraum).
 
-Kernfunktionen: Content Manager/Admin-Seite
+# Kernfunktionen: Content Manager/Admin-Seite
 
 1. Benutzerverwaltung
 
