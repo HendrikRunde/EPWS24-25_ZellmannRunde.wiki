@@ -77,3 +77,55 @@
 
 - Übersichtlich gestaltete Oberfläche zur effizienten Verwaltung aller Funktionen.
 - Intuitive Navigation und Workflows, um den administrativen Aufwand zu reduzieren.
+
+
+# Kernfunktionen sortiert nach ihrer Priorität
+
+## Kunden/ Nutzer Seite
+
+### Höchste Priorität
+
+**-Personalisierter Optimierungslink**
+
+**-Datei-Upload**
+
+**-Optimierungsprozess starten**
+
+**-Download der optimierten Dateien**
+
+### Mittlere Priorität
+
+**-Prüfung des Upload-Limits**
+
+**-Fehlermeldungen und Hinweise**
+
+### Niedrige Priorität
+
+**-Mehrfachnutzung des Links**
+
+
+## Content Manager Seite
+
+### Höchste Priorität
+
+**-Erstellung personalisierter Links**
+
+**-Benutzerverwaltung**
+
+**-Admin-Dashboard**
+
+### Mittlere Priorität
+
+**-Monitoring und Statistiken**
+
+**-Bearbeitung und Anpassung von Links**
+
+### Niedrige Priorität
+
+**-Sicherheit und Zugangskontrolle**
+
+**-Fehlerbehandlung und Support**
+
+
+
+
