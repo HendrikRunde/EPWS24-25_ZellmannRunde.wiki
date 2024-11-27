@@ -83,48 +83,40 @@
 
 ## Kunden/ Nutzer Seite
 
-### Höchste Priorität
+**Höchste Priorität**
 
-**-Personalisierter Optimierungslink**
+- Personalisierter Optimierungslink
+- Datei-Upload
+- Optimierungsprozess starten
+- Download der optimierten Dateien
 
-**-Datei-Upload**
+**Mittlere Priorität**
 
-**-Optimierungsprozess starten**
+- Prüfung des Upload-Limits
+- Fehlermeldungen und Hinweise
 
-**-Download der optimierten Dateien**
+**Niedrige Priorität**
 
-### Mittlere Priorität
-
-**-Prüfung des Upload-Limits**
-
-**-Fehlermeldungen und Hinweise**
-
-### Niedrige Priorität
-
-**-Mehrfachnutzung des Links**
+- Mehrfachnutzung des Links
 
 
 ## Content Manager Seite
 
-### Höchste Priorität
+**Höchste Priorität**
 
-**-Erstellung personalisierter Links**
+- Erstellung personalisierter Links
+- Benutzerverwaltung
+- Admin-Dashboard
 
-**-Benutzerverwaltung**
+**Mittlere Priorität**
 
-**-Admin-Dashboard**
+- Monitoring und Statistiken
+- Bearbeitung und Anpassung von Links
 
-### Mittlere Priorität
+**Niedrige Priorität**
 
-**-Monitoring und Statistiken**
-
-**-Bearbeitung und Anpassung von Links**
-
-### Niedrige Priorität
-
-**-Sicherheit und Zugangskontrolle**
-
-**-Fehlerbehandlung und Support**
+- Sicherheit und Zugangskontrolle
+- Fehlerbehandlung und Support
 
 
 
