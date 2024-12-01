@@ -70,3 +70,39 @@ Fail-Kriterien:
 
 Fallback-Kriterien:
 * Verbesserung der Benutzeroberfläche und der Rückmeldesysteme, um deutlichere und genauere Fortschrittsanzeigen zu bieten.
+
+# Durchführung aller POC´s
+
+# 3. POC
+Zuallererst wurde der **3. POC´s** geprüft und somit ob verschiedene Komprimierungsalgorithmen eine akzeptable Qualitätsstufe für die Dateiformate JPEG, PNG, und MP4 gewährleisten. Es wurden folgende Bibliotheken für typescript verwendet: 
+
+* JPEG und PNG: sharp (https://www.npmjs.com/package/sharp)
+* MP4: fluent-ffmpeg (https://www.npmjs.com/package/fluent-ffmpeg) befinden sich im Ordner POC
+
+Zunächst wurden die JPEG- und PNG-Dateiformate mithilfe vorliegender Testdateien komprimiert (80%). Es kam zu folgenden Ergebnissen:
+![18941_en_1](https://github.com/user-attachments/assets/fd9258cd-5a06-4252-bcb6-ecebd903fa15)
+![cf992604690b75bb1233b1300_compressed](https://github.com/user-attachments/assets/97cf9314-5029-486c-bc69-86ea50afe685)
+![compress-images](https://github.com/user-attachments/assets/625dbdb2-9ce4-47d3-b35e-5ec916a0f593)
+
+![file_example_PNG_3MB](https://github.com/user-attachments/assets/486cb1d4-06a7-45d6-8c4f-11b65abd459d)
+![4234b01caa7c029165bd2f500_compressed](https://github.com/user-attachments/assets/20967f58-f628-41e1-aea6-49783ebd043d)
+![image](https://github.com/user-attachments/assets/e3d9a7be-a735-4e61-9182-8e33b9e6cf0e)
+
+![compress-video](https://github.com/user-attachments/assets/c2b26c10-b447-41b7-a903-8b8f68270b3f)
+
+Alle Fail- bzw. Fallback-Kriterien konnten mit der Durchführung und den anschließenden Ergebnissen ausgeschlossen werden.
+
+# 1. POC
+Als nächstes wurde der **1. POC** geprüft. Dabei wurde die Option einer Qualitätsanpassung durch verwendete Framework getestet. Erneut wurde bei Bilddateien mit einer Qualitätsrate von 80% gearbeitet. Bei Videodateien gibt es sowohl die Option die Qualität der Komprimierung als auch die Qualität anhand der Geschwindigkeit des Komprimierungsvorgangs zu bestimmen (ultrafast, superfast, veryfast, faster, fast, medium, slow, slower, veryslow). Die Ergebnisse befinden sich auch hier im Ordner POC. Fail- und Fallback-Kriterien konnten erneut ausgeschlossen werden.
+
+# 2. und 4. POC
+Zuallerletzt wurden der **2. und 4. POC** geprüft. Hierbei soll das System mehrere Datei-Uploads gleichzeitig stabil und performant verarbeiten. Durch den 4. POC ist auch eine Fortschrittsanzeige über jeden einzelnen Upload inkludiert. Die Ergbnisse werden in den folgenden Bildern deutlich:
+
+![compress-images-muptiple-upload](https://github.com/user-attachments/assets/b7bb3899-da0e-4a82-98ba-9b58f5e78fa6)
+
+
+4. POC
+
+![compress-images-muptiple-upload-progress](https://github.com/user-attachments/assets/7e1de86b-4163-41c1-a08d-b6afe275ef78)
+
+Auch hier konnten alle Fail- als auch Fallback-Kriterien ausgeschlossen werden.
