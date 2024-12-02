@@ -1,3 +1,10 @@
+# 02.12.2024 7. Open Space
+
+* User Flow Kunde-> mehrere Dateien gleichzeitig hinzufügen
+* Kernfunktionalitäten aufgelistet + Prioritäten gesetzt
+* erste POC s durchgeführt
+* Tech Stack + ADR s
+
 # 25.11 6. Open Space
 * Marktanalyse -> zusammengefasst, korrigiert
 * User Flow Kunde+ Content Manager Visualisierung ergänzt
