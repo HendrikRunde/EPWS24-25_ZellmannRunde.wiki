@@ -1,0 +1,1 @@
+Auf dieser Seite wird die Architektur unserer geplanten Webanwendung veranschaulicht
