@@ -2,18 +2,18 @@
 
 ## Wird:
 
-- Das System wird personalisierte Optimierungslinks bereitstellen, die zeitlich begrenzt sind und eine automatische Weiterleitung zur Upload-Seite ermöglichen.
 - Das System wird den Datei-Upload von Bildern, Videos und Audioformaten über Drag & Drop oder Dateiauswahl ermöglichen.
 - Das System wird die hochgeladenen Dateien optimieren, indem es sie gemäß vorgegebenen Parametern wie Größe, Auflösung und Qualität anpasst, und den Fortschritt anzeigt.
 - Das System wird die optimierten Dateien zum Download bereitstellen und dem Nutzer Informationen zur Dateigröße vor und nach der Optimierung anzeigen.
+- Das System wird personalisierte, zeitlich begrenzte Optimierungslinks bereitstellen, die zeitlich begrenzt sind und eine automatische Weiterleitung zur Datei-Download ermöglichen.
 - Das System wird dem Content Manager ermöglichen, personalisierte Links mit spezifischen Optimierungsparametern und Upload-Limits zu erstellen.
 - Das System wird eine Benutzerverwaltung anbieten, mit der Kundenkonten erstellt, bearbeitet und gelöscht werden können.
 - Das System wird ein Admin-Dashboard bereitstellen, das eine intuitive und übersichtliche Navigation für die Verwaltung aller Funktionen bietet.
 
 ## Soll:
 
-- Das System soll das Upload-Limit prüfen und den Nutzer informieren, wenn das Maximum erreicht ist, mit der Option, den Content Manager zu kontaktieren.
-- Das System soll Fehlermeldungen bei technischen Problemen wie ungültigen Links oder abgelaufenem Guthaben anzeigen und Lösungsvorschläge anbieten.
+- Das System soll das Upload-Limit prüfen und den Nutzer informieren, wenn das Maximum erreicht ist.
+- Das System soll Fehlermeldungen bei technischen Problemen wie ungültigen Links oder abgelaufenem Guthaben anzeigen.
 - Das System soll Monitoring- und Statistikfunktionen bereitstellen, um dem Content Manager Einblicke in die Nutzung von Links, hochgeladene Dateien und verbleibendes Guthaben zu geben.
 - Das System soll die Bearbeitung und Anpassung von Links ermöglichen, indem Upload-Limits, Gültigkeitszeiträume oder Optimierungsparameter aktualisiert werden können.
 
