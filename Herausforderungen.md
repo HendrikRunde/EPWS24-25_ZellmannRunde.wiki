@@ -1,3 +1,48 @@
+# erweiterte Risiken
+
+## Architekturelle Risiken
+
+**Speichereffizienz und Skalierbarkeit**
+- Wachsende Datenmengen könnten die Speicherkapazität und Performance der Cloud-Infrastruktur (Firebase) überfordern.
+
+**Systemverfügbarkeit bei hoher Benutzerlast**
+- Plötzliche Traffic-Spitzen könnten das System überlasten, was zu Ausfällen oder verlangsamter Performance führt.
+   
+**Einheitliche Links und Konsistenz**
+- Die Generierung, Validierung und Nachverfolgbarkeit personalisierter Links muss zuverlässig gewährleistet sein, um ein konsistentes Nutzererlebnis zu bieten.
+
+## Risiken bei Kommunikation/Interaktion von Anwendungsobjekten
+
+**Datenflüsse zwischen Komponenten**
+- Fehlende oder fehlerhafte Kommunikation zwischen Frontend, Backend und Cloud-Diensten könnte zu Datenverlust oder Inkonsistenz führen.
+ 
+**Optimierungsprozess und Fortschrittsanzeige**
+- Unvollständige Optimierungen oder fehlendes Feedback während der Verarbeitung könnten die Benutzererfahrung beeinträchtigen.
+    
+**Benutzerrollen und Berechtigungen**
+- Fehler in der Zugriffskontrolle könnten Sicherheitslücken schaffen oder Funktionen für falsche Benutzergruppen zugänglich machen.
+
+## Technische Risiken
+
+**Handling großer Dateien**
+- Hochauflösende Mediendateien könnten lange Ladezeiten und hohe Bandbreitennutzung verursachen, was die Nutzererfahrung beeinträchtigt.
+    
+**Vielseitige Formatunterstützung**
+- Unzureichende Unterstützung wichtiger Medienformate (z. B. Bilder, Videos, Audio) könnte Nutzeranforderungen nicht erfüllen.
+    
+**Qualitätserhaltung bei Komprimierung**
+- Die Optimierung könnte zu sichtbarem Qualitätsverlust führen, was den Nutzen der Anwendung einschränkt.
+    
+**Sicherheit und Datenschutz**
+- Fehler in Sicherheitsprotokollen könnten zu Datenverlust oder Datenschutzverletzungen führen, was rechtliche Konsequenzen haben könnte.
+
+
+
+
+
+
+
+
 # Mögliche Herausforderungen
 
 Handling großer Dateien
