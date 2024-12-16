@@ -76,6 +76,7 @@ Fallback-Kriterien:
 
 # Durchführung aller POC´s
 [POC für Bildkomprimierung](https://github.com/HendrikRunde/EPWS24-25_ZellmannRunde/blob/main/poc/src/server/api/compress-images.ts)
+
 [POC für Videokomprimierung](https://github.com/HendrikRunde/EPWS24-25_ZellmannRunde/blob/main/poc/src/server/api/compress-video.ts)
 
 # 3. POC
