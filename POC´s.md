@@ -4,9 +4,11 @@
 
 **2. Prüfen, ob das System mehrere gleichzeitige Datei-Uploads stabil und performant verarbeitet**
 
-**3. Prüfen, ob verschiedene Komprimierungsalgorithmen eine akzeptable Qualitätsstufe bei unterschiedlichen Dateiformaten (z. B. JPEG, PNG, MP4) gewährleisten**
+**3. Prüfen, ob verschiedene Komprimierungsalgorithmen eine akzeptable Qualitätsstufe bei unterschiedlichen Dateiformaten (JPEG, PNG, MP3 und MP4) gewährleisten**
 
 **4. Prüfen, ob Nutzer während des Upload- und Verarbeitungsprozesses durch Fortschrittsanzeigen und Rückmeldungen ausreichend informiert werden**
+
+**5. Prüfen, ob lesender und schreibender Zugriff auf Datenbank (Google Firebase) funktioniert**
 
 Alle Prüfungen sollen für alle Medientypen durchgeführt werden (JPEG, PNG, MP3, MP4)
 
@@ -106,7 +108,7 @@ Alle Fail- bzw. Fallback-Kriterien konnten mit der Durchführung und den anschli
 Als nächstes wurde der **1. POC** geprüft. Dabei wurde die Option einer Qualitätsanpassung durch verwendete Framework getestet. Erneut wurde bei Bilddateien mit einer Qualitätsrate von 80% gearbeitet. Bei Videodateien gibt es sowohl die Option die Qualität der Komprimierung als auch die Qualität anhand der Geschwindigkeit des Komprimierungsvorgangs zu bestimmen (ultrafast, superfast, veryfast, faster, fast, medium, slow, slower, veryslow). Die Ergebnisse befinden sich auch hier im Ordner POC. Fail- und Fallback-Kriterien konnten erneut ausgeschlossen werden.
 
 # 2. und 4. POC
-Zuallerletzt wurden der **2. und 4. POC** geprüft. Hierbei soll das System mehrere Datei-Uploads gleichzeitig stabil und performant verarbeiten. Durch den 4. POC ist auch eine Fortschrittsanzeige über jeden einzelnen Upload inkludiert. Die Ergbnisse werden in den folgenden Bildern deutlich:
+Des Weiteren wurden der **2. und 4. POC** geprüft. Hierbei soll das System mehrere Datei-Uploads gleichzeitig stabil und performant verarbeiten. Durch den 4. POC ist auch eine Fortschrittsanzeige über jeden einzelnen Upload inkludiert. Die Ergbnisse werden in den folgenden Bildern deutlich:
 
 ![compress-images-muptiple-upload](https://github.com/user-attachments/assets/b7bb3899-da0e-4a82-98ba-9b58f5e78fa6)
 
@@ -116,3 +118,10 @@ Zuallerletzt wurden der **2. und 4. POC** geprüft. Hierbei soll das System mehr
 ![compress-images-muptiple-upload-progress](https://github.com/user-attachments/assets/7e1de86b-4163-41c1-a08d-b6afe275ef78)
 
 Auch hier konnten alle Fail- als auch Fallback-Kriterien ausgeschlossen werden.
+
+# 5. POC
+Im 5. POC wurde nun getestet, ob Daten aus unserer Datenbank gelesen und in diese geschrieben werden können. Dabei wurde bei Google Firebase ein Projekt (shrinkIT) erstellt, um diese Realtime Datenbank nutzen zu können. Über ein Nuxt-Projekt wurde dann eine Verbindung zur Datenbank hergestellt und daraufhin eine Seite angelegt über die es möglich ist Daten in die Datenbank zu schreiben. Was genau in die Datenbank geschrieben wird, lässt sich innerhalb der Firebase Console beobachten. Der Beispieltext aus der Datenbank wird ausgelesen, auf der Seite dargestellt und stimmt mit dem Text in der Firebase Console überein.
+
+![image](https://github.com/user-attachments/assets/b13cc298-214e-4f29-a6a0-d5609d8ac7d6)
+![image](https://github.com/user-attachments/assets/2ae6e3fa-3da0-4932-a38c-ddfe96cca4b2)
+
