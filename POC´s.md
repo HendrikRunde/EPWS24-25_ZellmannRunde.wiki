@@ -120,7 +120,7 @@ Des Weiteren wurden der **2. und 4. POC** geprüft. Hierbei soll das System mehr
 Auch hier konnten alle Fail- als auch Fallback-Kriterien ausgeschlossen werden.
 
 # 5. POC
-Im 5. POC wurde nun getestet, ob Daten aus unserer Datenbank gelesen und in diese geschrieben werden können. Dabei wurde bei Google Firebase ein Projekt (shrinkIT) erstellt, um diese Realtime Datenbank nutzen zu können. Über ein Nuxt-Projekt wurde dann eine Verbindung zur Datenbank hergestellt und daraufhin eine Seite angelegt über die es möglich ist Daten in die Datenbank zu schreiben. Was genau in die Datenbank geschrieben wird, lässt sich innerhalb der Firebase Console beobachten. Der Beispieltext aus der Datenbank wird ausgelesen, auf der Seite dargestellt und stimmt mit dem Text in der Firebase Console überein.
+Im 5. POC wurde nun getestet, ob Daten aus unserer Datenbank gelesen und in diese geschrieben werden können. Dabei wurde bei Google Firebase ein Projekt (shrinkIT) erstellt, um diese Realtime Datenbank nutzen zu können. Über ein Nuxt-Projekt wurde dann eine Verbindung zur Datenbank hergestellt und daraufhin eine Seite angelegt über die es möglich ist Daten in die Datenbank zu schreiben. Was genau in die Datenbank geschrieben wird, lässt sich innerhalb der Firebase Console beobachten. Der Beispieltext "Persona Anna Müller" wird ausgelesen, auf der Seite dargestellt und stimmt mit dem Text in der Firebase Console überein.
 
 ![image](https://github.com/user-attachments/assets/b13cc298-214e-4f29-a6a0-d5609d8ac7d6)
 ![image](https://github.com/user-attachments/assets/2ae6e3fa-3da0-4932-a38c-ddfe96cca4b2)
