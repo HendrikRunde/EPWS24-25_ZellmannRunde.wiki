@@ -1,3 +1,9 @@
+# 09.12.2024 2. Audit
+
+* Video aufgenommen
+* Architektur angepasst
+* POCs erweitert
+
 # 02.12.2024 7. Open Space
 
 * User Flow Kunde-> mehrere Dateien gleichzeitig hinzufügen
