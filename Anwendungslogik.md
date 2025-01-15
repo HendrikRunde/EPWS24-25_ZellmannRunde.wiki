@@ -1,1 +1,1 @@
-Anwendungslogik shrinkIT
+Anwendungslogik ShrinkIT
