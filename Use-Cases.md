@@ -20,27 +20,24 @@
 
 Titel: Erstellen eines personalisierten Links mit Dateioptimierungs-Vorgaben
 
-Akteur: Admin
+# Use Case für Content-Manager
 
-Beschreibung: Der Admin durchläuft mehrere Schritte im Dashboard, um individuelle Dateioptimierungsvorgaben zu erstellen und einen personalisierten Upload-Link für einen Kunden zu generieren.
+Akteur: Content-Manager
+
+Beschreibung: Dem Content-Manager werden alle relevanten Benutzer- und Systeminformationen zur Verfügung gestellt, nachdem sie sich in der Anwendung registriert haben.
 
 Ablauf:
 
-1.  Der Admin öffnet die Web-Anwendung und wird zur Startseite geleitet.	
-2.  Der Admin gibt seine Zugangsdaten ein und meldet sich im System an.
-3.  Nach erfolgreicher Anmeldung wird der Admin zum Admin-Dashboard weitergeleitet.
-4.  Im Dashboard wählt der Admin den Kunden aus, für den ein personalisierter Link mit spezifischen Vorgaben erstellt werden soll.
-5.  Der Admin legt die Vorgaben für die Dateioptimierung fest, darunter:
-	•	Maximale Dateigröße
-	•	Maximale Auflösung für Bild- oder Videodateien
-	•	Komprimierungsgrad und spezifische Einstellungen für verschiedene Dateiformate
-6.  Der Admin definiert das Upload-Guthaben für den Kunden, das die Anzahl der Dateien oder das maximale Datenvolumen begrenzt.
-7.  Der Admin legt die Zeitspanne fest, in der der personalisierte Link aktiv und nutzbar sein soll.
-8.  Der Admin speichert die festgelegten Vorgaben und Einstellungen, um die Konfiguration für diesen Kunden zu sichern.
-9.  Nach dem Speichern generiert das System automatisch einen personalisierten Upload-Link, der alle festgelegten Parameter enthält. Der Admin stellt dem Kunden den Link übers Kunden Dashboard bereit.
+1.  Der Content-Manager öffnet die Web-Anwendung und wird zur Startseite geleitet.	
+2.  Der Content-Manager gibt seine Zugangsdaten ein und meldet sich im System an.
+3.  Nach erfolgreicher Anmeldung wird der Content-Manager zum CM-Dashboard weitergeleitet.
+4.  Der Content-Manager erhält einen Überblick über alle Systeminformationen wie Speicherplatz pro Benutzer, aktive Benutzer, gesamter Speicherverbrauch, usw.
+5. Der Content-Manager verfügt über eine Liste aller im System registrierter Benutzer für die jeweils ein personalisierter Zugriffslink erstellt werden muss (nicht im Prototyp miteinbegriffen).
+6. Der Admin legt die Zeitspanne fest, in der der personalisierte Link aktiv und nutzbar sein soll (nicht im Prototyp miteinbegriffen).
+7. Der Content-Manager kann zudem das Upload-Guthaben pro Benutzer manuell festlegen (nicht im Prototyp miteinbegriffen).
 
 Ergebnis:
-Der Kunde erhält einen personalisierten Link mit den festgelegten Vorgaben zur Dateioptimierung und kann über diesen Link Dateien hochladen, die gemäß den Admin-Einstellungen optimiert werden.
+Der Kunde erhält einen personalisierten Link mit den festgelegten Vorgaben zur Dateioptimierung und kann über diesen Link Dateien hochladen, die gemäß den Content-Manager-Einstellungen optimiert werden.
 
 
 
@@ -48,47 +45,19 @@ Der Kunde erhält einen personalisierten Link mit den festgelegten Vorgaben zur 
 
 Titel: Upload und Download von optimierten Dateien
 
- Akteur: Kunde 
+Akteur: Kunde 
 
-Beschreibung: Der Kunde erhält vom Admin einen personalisierten Link, über den er Dateien hochladen kann. Diese Dateien werden automatisch nach den Vorgaben des Admins optimiert und stehen anschließend zum Download bereit.
+Beschreibung: Der Kunde erhält vom Content-Manager einen personalisierten Link, über den er Dateien hochladen kann. Diese Dateien werden automatisch nach den Vorgaben des Content-Managers optimiert und stehen anschließend zum Download bereit.
 
 Ablauf:
-1.  Der Kunde erhält einen personalisierten Link vom Admin und öffnet diesen in einem Browser.
-2.  Nach dem Öffnen des Links wird der Kunde zur Startseite der Anwendung geleitet, wo eine kurze Anleitung angezeigt wird, die den Upload- und Optimierungsprozess erklärt.
-3.  Der Kunde sieht den Upload-Bereich mit der Option, Dateien per Drag-and-Drop hinzuzufügen oder über eine Schaltfläche gezielt von seinem Gerät auszuwählen.
-4.  Der Kunde zieht Dateien in den Upload-Bereich oder klickt auf „Dateien auswählen“
-5.  Die Anwendung startet den Upload-Prozess automatisch. Währenddessen zeigt eine Fortschrittsanzeige den aktuellen Status des Uploads und der Optimierung an, damit der Kunde den Fortschritt nachvollziehen kann.
-6.  Sobald der Upload abgeschlossen ist, beginnt die Anwendung mit der Optimierung der Dateien. Eine visuelle Anzeige weist den Kunden darauf hin, dass der Vorgang noch läuft
+1.  Der Kunde erhält einen personalisierten Link vom Content-Manager und öffnet diesen in einem Browser.
+2.  Der Kunde sieht auf seiner Startseite den Upload-Bereich mit der Option, Dateien per Drag-and-Drop hinzuzufügen oder über eine Schaltfläche gezielt von seinem Gerät auszuwählen.
+3.  Der Kunde zieht Dateien in den Upload-Bereich oder klickt auf „Dateien auswählen“
+4.  Die Anwendung startet den Upload-Prozess automatisch. Währenddessen zeigt eine Fortschrittsanzeige den aktuellen Status des Uploads an, damit der Kunde den Fortschritt nachvollziehen kann.
+5. Es wird eine Liste aller hochgeladenen Dateien ausgegeben mit der Option die Dateiauswahl komprimieren zu lassen.
+6. Sobald die Komprimierung gestartet wird, weist eine visuelle Anzeige den Kunden darauf hin, dass der Vorgang noch läuft.
 7.  Nach Abschluss der Optimierung erhält der Kunde eine Abschlussmeldung.
-8.  Eine Download-Schaltfläche erscheint, über die der Kunde die optimierten Dateien direkt auf sein Gerät herunterladen kann.
-9.  Falls das vom Admin festgelegte Guthabenlimit erreicht ist, wird der Kunde darüber informiert und erhält ggf. eine Nachricht, wie er weitere Uploads anfragen kann.
+8.  Falls das Guthaben des Kunden überschritten ist, wird der Kunde in Form einer Nachricht darüber informiert, dass seine Dateiauswahl nicht komprimiert werden kann und vorher angepasst werden muss.
 
 Ergebnis:
- Der Kunde erhält die optimierten Dateien, die er ohne weitere Anpassungen direkt in das CMS hochladen kann. Der gesamte Vorgang ist schnell und benutzerfreundlich und erfordert kein technisches Vorwissen.
-
-
-# User Flow Account-Manager und Kunde
-
-Account-Manager
-1. Anmeldung im Adminbereich 
-2. Definition der Vorgaben für Dateigröße/Auflösung
-3. Auswahl des Kunden
-4. Definition bzw. Prüfen des Guthabens für jeden einzelnen Kunden
-5. Definition bzw. Prüfen des Gültigkeitszeitraumes personalisierter Links
-6. Generierung des personalisierten Zugriffslinks
-7. Änderungen speichern
-
-Kunde
-1. Anmeldung in der Anwendung
-2. Dashboard-Übersicht
-
-3a. erhält Information, ob noch genügend Guthaben vorhanden ist
-
-3b. Exception: weitere Verkleinerung nicht möglich
-
-4a. Hochladen der gewünschten Mediendatei
-
-4b. Möglichkeit Vorgang abzubrechen
-
-5. Visuelle Bestätigung und Erhalten des fertigen Ergebnisses als Download
-
+Der Kunde erhält die optimierten Dateien, die er ohne weitere Anpassungen direkt in das CMS hochladen kann. Der gesamte Vorgang ist schnell und benutzerfreundlich und erfordert kein technisches Vorwissen.
