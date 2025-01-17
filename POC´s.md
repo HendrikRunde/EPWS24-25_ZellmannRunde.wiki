@@ -10,7 +10,7 @@
 
 **5. Prüfen, ob lesender und schreibender Zugriff auf Datenbank (Google Firebase) funktioniert**
 
-**6. Sicherstellen, dass der Content Manager einen eindeutigen Link mit den eingegebenen Parametern erstellen kann.
+** 6. Prüfen, ob der Content Manager einen eindeutigen Link erzeugen kann der Parameter enthält, die an die Optimierungsseite übergeben und verarbeitet werden.
 
 Alle Prüfungen sollen für alle Medientypen durchgeführt werden (JPEG, PNG, MP3, MP4)
 
