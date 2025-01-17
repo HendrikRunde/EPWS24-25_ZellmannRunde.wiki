@@ -10,6 +10,8 @@
 
 **5. Prüfen, ob lesender und schreibender Zugriff auf Datenbank (Google Firebase) funktioniert**
 
+**6. Sicherstellen, dass der Content Manager einen eindeutigen Link mit den eingegebenen Parametern erstellen kann.
+
 Alle Prüfungen sollen für alle Medientypen durchgeführt werden (JPEG, PNG, MP3, MP4)
 
 # Exit-, Fail- und Fallback-Kriterien für unsere POC`s
@@ -76,6 +78,31 @@ Fail-Kriterien:
 Fallback-Kriterien:
 * Verbesserung der Benutzeroberfläche und der Rückmeldesysteme, um deutlichere und genauere Fortschrittsanzeigen zu bieten.
 
+
+** POC: Erstellung eines personalisierten Links**
+
+Ziel: 
+* Sicherstellen, dass der Content Manager einen eindeutigen Link mit den eingegebenen Parametern erstellen kann.
+
+Exit-Kriterien:
+
+* Ein Link wird erfolgreich generiert.
+* Der Link enthält eine eindeutige ID und die eingegebenen Parameter:
+- Maximale Uploads.
+- Gültigkeitszeitraum.
+- Optimierungsparameter.
+* Der generierte Link wird korrekt gespeichert.
+
+Fail-Kriterien:
+
+* Der Link wird nicht erstellt oder ist nicht eindeutig.
+* Die eingegebenen Parameter werden nicht übernommen.
+* Der Link wird nicht in der Datenbank gespeichert.
+
+Fallback-Kriterien:
+
+* Es wird ein Standardlink mit vordefinierten Parametern erstellt.
+
 # Durchführung aller POC´s
 [POC für Bildkomprimierung (Frontend)](https://github.com/HendrikRunde/EPWS24-25_ZellmannRunde/blob/main/poc/src/pages/compress-images.vue)
 
@@ -124,4 +151,15 @@ Im 5. POC wurde nun getestet, ob Daten aus unserer Datenbank gelesen und in dies
 
 ![image](https://github.com/user-attachments/assets/b13cc298-214e-4f29-a6a0-d5609d8ac7d6)
 ![image](https://github.com/user-attachments/assets/2ae6e3fa-3da0-4932-a38c-ddfe96cca4b2)
+
+# 6. POC
+
+Im 6. POC wurde getestet, ob der Content Manager einen eindeutigen Link erzeugen kann, in dem er Parameter festlegen kann. Dieser Link soll auf die Optimierungsseite führen, welche die übergebenen Parameter entgegen nimmt und verarbeitet. Auf dem ersten Bild ist zu erkennen das der Content Manager einen Link mit den vorläufigen Parametern Max Uploads, Validity(Gültigkeit) und Quality festlegen kann.
+
+![Bildschirmfoto 2025-01-17 um 06 40 38](https://github.com/user-attachments/assets/8af4b9ad-7174-4c51-8a89-b16c82b759fa)
+
+Auf dem zweiten Bild sieht man die durch generierten Link erreichte Optimierungsseite, welche auf Grundlage der übergebenen Parameter erzeugt wird. Die Optimierungsseite zeigt die verfügbaren Uploads und zeigt Kaufgrundlage des Gültigkeitszeitraums entweder die Optimierungsseite oder eine Fehlermeldung das der Link abgelaufen ist.
+
+![Bildschirmfoto 2025-01-17 um 06 41 54](https://github.com/user-attachments/assets/bd9189d9-a688-4022-84b4-ec1c48b41dce)
+
 
