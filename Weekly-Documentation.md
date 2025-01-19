@@ -1,3 +1,11 @@
+# 13.01.2025
+
+**Auditvobereitung**
+* Use Cases und Architektur angepasst
+* POCs zur Komprimierung mehrerer Video- und Audiodateien sowie lesenden und schreibenden Zugriff auf verwendete Datenbank erstellt
+* Prototypen entwickelt
+
+
 # 09.12.2024 2. Audit
 
 * Video aufgenommen
