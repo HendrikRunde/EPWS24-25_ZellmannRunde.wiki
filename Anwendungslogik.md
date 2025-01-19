@@ -1,4 +1,4 @@
-**ShrinkIT in 10 Schritten**
+**ShrinkIT in 14 Schritten**
 
 1. Content Manager meldet sich in seinem persönlichen Bereich an.
 
