@@ -1,4 +1,4 @@
-# 13.01.2025
+# 13.01.2025 8. Open Space
 
 **Auditvorbereitung**
 * Use Cases und Architektur angepasst
