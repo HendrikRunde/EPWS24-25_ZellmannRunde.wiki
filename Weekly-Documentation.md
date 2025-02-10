@@ -1,3 +1,10 @@
+# 20.01.2025 3. Audit
+
+* Prototyp fertig gestellt
+* POC Datenbank ergänzt
+* POC Link Generierung ergänzt
+* Architektur überarbeitet
+
 # 13.01.2025 8. Open Space
 
 **Auditvorbereitung**
@@ -53,3 +60,5 @@
 # 14.10 1. Open Space
 * eigene Ideenvorschläge fürs Projekt berücksichtigt
 * sich auf das vorgegebene Projektthema geeinigt
+
+
