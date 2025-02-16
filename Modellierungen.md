@@ -9,18 +9,10 @@
 
 ![User Flow Content Manager](https://github.com/user-attachments/assets/b37f5dad-0eff-45cf-9b0d-975fa88371b7)
 
+# Concept Map
+![Mind Map](https://github.com/user-attachments/assets/47538c59-5368-4282-bfef-dd220ebcedb2)
 
-
-# Frühere Versionen
-
-
-### User Flow Kunde
-
-![User Flow Kunde](https://github.com/user-attachments/assets/f344ce52-5499-4ef7-b646-a4ee1bf977c2)
-
-Titel: Erstellen eines personalisierten Links mit Dateioptimierungs-Vorgaben
-
-# Use Case für Content-Manager
+# Textuelle Beschreibung Content-Manager
 
 Akteur: Content-Manager
 
@@ -41,7 +33,7 @@ Der Kunde erhält einen personalisierten Link mit den festgelegten Vorgaben zur 
 
 
 
-# Use Case für Kunden
+# Textuelle Beschreibung Kunde
 
 Titel: Upload und Download von optimierten Dateien
 
